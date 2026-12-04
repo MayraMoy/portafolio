@@ -1,4 +1,4 @@
-import gestionHoras from "../../../assets/images/gestionhoras.webp";
+import gestionHoras from "../../../assets/images/gestionHoras.webp";
 import sistemaNoticias from "../../../assets/images/sistemaNoticias.webp";
 import gestionTurnos from "../../../assets/images/gestionTurnos.webp";
 import economiaCircular from "../../../assets/images/ecoCircular.webp";
