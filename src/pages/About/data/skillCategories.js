@@ -3,20 +3,20 @@ import { FaLayerGroup, FaServer, FaTools } from "react-icons/fa";
 export const skillCategories = [
   {
     id: "frontend",
-    title: "Frontend",
+    title: "Interfaces Web",
     Icon: FaLayerGroup,
-    skills: ["React", "JavaScript", "HTML5", "CSS3", "Tailwind CSS", "Bootstrap"],
+    skills: ["React", "JavaScript", "Tailwind CSS"],
   },
   {
     id: "backend",
-    title: "Backend & Bases de Datos",
+    title: "Backend & Datos",
     Icon: FaServer,
-    skills: ["Node.js", "Express", "Java", "Spring Boot", "APIs REST", "MongoDB", "MySQL", "SQLite"],
+    skills: ["Node.js", "Express", "Java", "Spring Boot", "MySQL", "MongoDB"],
   },
   {
     id: "herramientas",
-    title: "Herramientas & Estrategia",
+    title: "Metodología & Calidad",
     Icon: FaTools,
-    skills: ["Git & GitHub", "Postman", "SEO Técnico", "Scrum"],
+    skills: ["Git & GitHub", "APIs REST", "SEO Técnico", "Scrum"],
   },
 ];

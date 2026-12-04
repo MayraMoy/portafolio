@@ -1,45 +1,49 @@
+import { FiArrowUpRight } from "react-icons/fi";
 import CardImageCarousel from "./CardImageCarousel";
 
-const ProjectCard = ({ project, onOpenDetails }) => {
-  const stack = project.stack || [];
+const ProjectCard = ({ project, index, onOpenDetails }) => {
+  const number = String(index + 1).padStart(2, "0");
 
   return (
-    <div className="group flex flex-col justify-between h-full bg-white/[0.03] backdrop-blur-md border border-white/[0.08] rounded-2xl overflow-hidden transition-all duration-300 ease-[cubic-bezier(0.16,1,0.3,1)] hover:-translate-y-1 hover:bg-white/[0.05] hover:border-blue-400/30 hover:shadow-[0_20px_30px_-10px_rgba(0,0,0,0.6)]">
-      <CardImageCarousel project={project} />
+    <article className="group flex flex-col">
+      <div
+        onClick={() => onOpenDetails(project)}
+        className="cursor-pointer rounded-2xl overflow-hidden border border-white/[0.1] bg-white/[0.02] transition-colors duration-300 group-hover:border-[#e7d7b9]/40"
+      >
+        <CardImageCarousel project={project} />
+      </div>
 
-      <div className="p-6 flex flex-col flex-grow">
-        <h3 className="text-xl font-semibold text-white mb-3 leading-snug">
-          {project.title}
-        </h3>
-
-        <p className="text-slate-300 text-sm leading-relaxed mb-5">
-          {project.description}
-        </p>
-
-        <div className="flex flex-wrap gap-2 mb-6 mt-auto">
-          {stack.slice(0, 3).map((tech) => (
-            <span
-              key={tech}
-              className="bg-blue-500/[0.12] text-blue-300 border border-blue-500/25 px-[0.65rem] py-1 rounded-full text-xs"
-            >
-              {tech}
-            </span>
-          ))}
-          {stack.length > 3 && (
-            <span className="bg-blue-500/[0.12] text-blue-300 border border-blue-500/25 px-[0.65rem] py-1 rounded-full text-xs">
-              +{stack.length - 3}
-            </span>
+      <div className="pt-5 flex flex-col gap-2.5">
+        <div className="flex items-center gap-3 font-lato text-[0.78rem] tracking-[0.14em] uppercase text-[#e7d7b9]/75">
+          <span>{number}</span>
+          {project.role && (
+            <>
+              <span aria-hidden="true" className="text-white/25">
+                ·
+              </span>
+              <span className="text-white/50 truncate normal-case tracking-[0.02em]">
+                {project.role.split("|")[0].trim()}
+              </span>
+            </>
           )}
         </div>
 
-        <button
-          className="w-full inline-flex items-center justify-center gap-2 py-2.5 px-5 rounded-lg text-sm font-medium text-white bg-blue-600 border-none cursor-pointer transition-all duration-200 hover:bg-blue-700 hover:shadow-[0_0_12px_rgba(37,99,235,0.4)]"
-          onClick={() => onOpenDetails(project)}
-        >
-          Ver Más
-        </button>
+        <h3 className="font-lora text-[clamp(1.25rem,1.8vw,1.55rem)] font-normal text-white leading-snug m-0">
+          {project.title}
+        </h3>
+
+        <div className="pt-1">
+          <button
+            type="button"
+            className="inline-flex items-center gap-1.5 bg-transparent border-0 border-b border-white/25 px-0 pb-1 font-lato text-[0.9rem] font-normal text-white/85 cursor-pointer transition-colors duration-200 hover:text-[#e7d7b9] hover:border-[#e7d7b9]"
+            onClick={() => onOpenDetails(project)}
+          >
+            <span>Explorar proyecto</span>
+            <FiArrowUpRight className="text-sm opacity-80" />
+          </button>
+        </div>
       </div>
-    </div>
+    </article>
   );
 };
 

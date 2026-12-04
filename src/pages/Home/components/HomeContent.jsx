@@ -1,21 +1,17 @@
-import HomeButtons from "./HomeButtons";
-
-
 const HomeContent = () => (
-  <div className="flex flex-col items-start">
-    <p className="text-[clamp(1.1rem,1.8vw,1.25rem)] font-medium text-indigo-400 mb-[0.4rem]">
-      Hola, mi nombre es
-    </p>
-    <h1 className="text-[clamp(2.8rem,5vw,4.2rem)] font-extrabold leading-[1.08] tracking-[-1.5px] mb-[1.2rem] text-white">
-      Mayra Yazmin Moyano
+  <div className="relative z-[1] w-full flex flex-col items-start text-left select-none">
+    <h1
+      aria-label="Mayra Moyano"
+      className="w-full flex flex-col items-start gap-2 sm:gap-3 font-lora font-normal uppercase text-[clamp(3.2rem,10.2vw,152px)] leading-[0.95] tracking-[0.04em] text-white"
+    >
+      <span className="inline-block animate-mayra-in">Mayra</span>
+      <span className="inline-block animate-moyano-sequence">Moyano</span>
     </h1>
-    <p className="text-[clamp(0.95rem,1.2vw,1.1rem)] leading-[1.7] text-slate-400 mb-[2.2rem] max-w-[52ch] [&_strong]:text-slate-50 [&_strong]:font-semibold">
-      Desarrolladora <strong>Full Stack</strong> especializada en transformar
-      procesos manuales y presencias digitales limitadas en{" "}
-      <strong>productos web eficientes, escalables e intuitivos</strong>.
-    </p>
 
-    <HomeButtons />
+    <div className="mt-6 flex flex-col lg:flex-row lg:items-center gap-x-8 gap-y-1.5 font-lato text-[clamp(0.9rem,1.4vw,1.1rem)] font-normal tracking-[0.02em] text-white/80 animate-subtitles-reveal">
+      <span>Desarrolladora Full Stack</span>
+      <span>Técnica Superior en Desarrollo de Software</span>
+    </div>
   </div>
 );
 

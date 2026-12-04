@@ -2,14 +2,14 @@ import { skillCategories } from "../data/skillCategories";
 import SkillCategoryCard from "./SkillCategoryCard";
 
 const SkillsSection = () => (
-  <div className="mb-8">
-    <h3 className="text-[clamp(1.2rem,2vw,1.45rem)] font-bold text-white mb-6 tracking-[-0.5px]">
-      Stack Tecnológico
+  <div>
+    <h3 className="font-lora text-[clamp(1.5rem,2.2vw,1.9rem)] font-normal text-white pb-3.5 mb-7 border-b border-white/15 tracking-[0.01em]">
+      Stack Principal
     </h3>
 
-    <div className="grid grid-cols-3 gap-6 max-[1100px]:grid-cols-1">
-      {skillCategories.map(({ id, title, Icon, skills }) => (
-        <SkillCategoryCard key={id} title={title} Icon={Icon} skills={skills} />
+    <div className="flex flex-col gap-7">
+      {skillCategories.map(({ id, title, skills }) => (
+        <SkillCategoryCard key={id} title={title} skills={skills} />
       ))}
     </div>
   </div>

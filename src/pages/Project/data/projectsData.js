@@ -1,14 +1,70 @@
-import chatbot1 from '../../../assets/images/chatbot1.png';
-import chatbot2 from '../../../assets/images/chatbot2.png';
-import horas1 from '../../../assets/images/horas1.png'
-import horas2 from '../../../assets/images/horas2.png'
-import horas3 from '../../../assets/images/horas3.png'
-import circular1 from '../../../assets/images/circular1.png'
-import circular2 from '../../../assets/images/circular2.png'
-import portfolio1 from '../../../assets/images/portafolio1.png'
-import portfolio2 from '../../../assets/images/portafolio2.png'
+import gestionHoras from "../../../assets/images/gestionhoras.webp";
+import sistemaNoticias from "../../../assets/images/sistemaNoticias.webp";
+import gestionTurnos from "../../../assets/images/gestionTurnos.webp";
+import economiaCircular from "../../../assets/images/ecoCircular.webp";
 
 export const projectsData = [
+
+        {
+    title: "Sistema de Gestión de Turnos Hospitalarios",
+    role: "Desarrolladora Full Stack | 2026",
+    description: "Sistema web para la administración y asignación de turnos médicos, orientado a organizar la atención hospitalaria y optimizar la gestión de agendas de los profesionales.",
+    longDescription: "Desarrollo de una aplicación web para digitalizar la gestión de turnos hospitalarios. El sistema permite al personal administrativo asignar fechas y horarios de atención a los especialistas, gestionar sus agendas y consultar los turnos programados. Se contemplan diferentes reglas de asignación según la especialidad y la disponibilidad de los profesionales, buscando organizar la demanda de atención y facilitar el trabajo administrativo.",
+    features: [
+        "Se desarrolla un sistema de gestión de agendas que permite al personal administrativo asignar turnos a los profesionales médicos.",
+        "Se implementa un panel de control para consultar los turnos programados del día y facilitar el seguimiento de la actividad hospitalaria.",
+        "Se contemplan diferentes anticipaciones para la asignación de turnos según el tipo de atención médica.",
+        "Se permite gestionar horarios fijos y variables para adaptarse a las distintas modalidades de atención de los profesionales.",
+        "Se utiliza PostgreSQL como sistema de gestión de base de datos relacional y Prisma ORM para la interacción con los datos.",
+        "Se desarrolla una API REST con Node.js y Express para gestionar la comunicación entre el frontend y el backend."
+    ],
+    stack: [
+        "React",
+        "TypeScript",
+        "Node.js",
+        "Express",
+        "Prisma ORM",
+        "PostgreSQL",
+        "REST API"
+    ],
+    images: [gestionTurnos],
+    repoLink: "",
+    demoLink: ""
+},
+
+{
+    title: "ForoUPC | Sistema de Noticias y Resoluciones",
+    role: "Desarrolladora Full Stack | 2026",
+    description: "Plataforma web institucional para la publicación, consulta y gestión de noticias y resoluciones, con acceso diferenciado según el rol de cada usuario.",
+    longDescription: "Desarrollo de una aplicación web destinada a centralizar la comunicación institucional mediante la publicación de noticias y resoluciones. La plataforma permite a los visitantes consultar información reciente y acceder al contenido completo mediante autenticación. Incorpora gestión de usuarios y permisos, administración de publicaciones, categorías, etiquetas y comentarios, con funcionalidades diferenciadas para administradores y personal escolar. El proyecto utiliza una arquitectura desacoplada, con frontend y backend independientes que se comunican mediante una API REST.",
+    features: [
+        "Se implementa un sistema de autenticación mediante JWT para gestionar el acceso de los usuarios.",
+        "Se incorporan roles de ADMINISTRADOR y PERSONAL_ESCOLAR para controlar el acceso a las funcionalidades de gestión.",
+        "Los visitantes pueden consultar noticias y resoluciones recientes mediante vistas resumidas.",
+        "Se desarrolla la gestión de noticias y resoluciones, incluyendo operaciones de creación, consulta, actualización y eliminación.",
+        "Se incorporan categorías y etiquetas para organizar y clasificar las publicaciones institucionales.",
+        "Se implementa la gestión de comentarios con acceso restringido según los permisos de usuario.",
+        "Se utiliza Cloudinary para la gestión de imágenes y archivos.",
+    ],
+    stack: [
+        "Java",
+        "Spring Boot",
+        "Spring Security",
+        "Spring Data JPA",
+        "Hibernate",
+        "MySQL",
+        "Maven",
+        "JWT",
+        "React",
+        "Vite",
+        "JavaScript",
+        "Cloudinary",
+        "REST API"
+    ],
+    images: [sistemaNoticias],
+    repoLink: "",
+    demoLink: "https://upcfrontend-nine.vercel.app/"
+},
 
         {
             title: "Sistema Web para el Registro y Seguimiento de Horas de Práctica Técnica",
@@ -31,7 +87,7 @@ export const projectsData = [
                 "Lombok",
                 "REST API"
             ],
-            images: [horas1, horas2, horas3],
+            images: [gestionHoras],
             repoLink: "https://github.com/MayraMoy/tecnica.git",
             demoLink: ""
         },
@@ -60,46 +116,7 @@ export const projectsData = [
                 "JWT",
                 "Cloudinary",
             ],
-            images: [circular1, circular2],
+            images: [economiaCircular],
             repoLink: "",
-        },
-        {
-            title: "Portafolio Personal",
-            role: "Frontend Developer | Jul 2026 - Presente",
-            description: "Portafolio profesional desarrollado para presentar proyectos, experiencia y habilidades mediante una interfaz moderna, modular y responsive.",
-            longDescription: "Diseño e implementación de un portafolio personal con una arquitectura frontend escalable utilizando React, Vite y Tailwind CSS. El proyecto fue reorganizado mediante una estructura modular basada en componentes reutilizables, separación por páginas y gestión desacoplada de datos, facilitando el mantenimiento y la incorporación de nuevas funcionalidades. Además, se trabajó en la optimización de la experiencia de usuario mediante una interfaz responsive, navegación fluida y una identidad visual consistente.",
-            features: [
-                "Se utiliza una arquitectura modular para separar responsabilidades y facilitar el mantenimiento del proyecto.",
-                "Se migró de CSS tradicional a Tailwind CSS para agilizar el desarrollo y mantener estilos consistentes.",
-                "Se utiliza React Router para gestionar la navegación sin recargar la aplicación.",
-                "Se implementó un diseño responsive para garantizar una experiencia adecuada en distintos dispositivos.",
-            ],
-            stack: [
-                "React",
-                "Vite",
-                "Tailwind CSS",
-                "JavaScript",
-                "React Router",
-                "CSS"
-            ],
-            images: [portfolio1, portfolio2],
-            repoLink: "https://github.com/MayraMoy/portafolio.git",
-            demoLink: "https://portafolio-jade-delta.vercel.app/"
-        },
-        {
-            title: "Chatbot de Captación de Leads",
-            role: "Desarrollador Full Stack | Abril 2026 - Presente",
-            description: "Asistente conversacional interactivo para la captura y sincronización de leads sin backend complejo.",
-            longDescription: "Solución ligera de automatización de ventas que captura datos de clientes potenciales a través de una interfaz conversacional en React y los persiste directamente en tiempo real.",
-            features: [
-                "Se implementó una interfaz conversacional para representar de forma clara el flujo que se busca validar con el cliente.",
-                "Se utilizó Google Apps Script como intermediario con Google Sheets para reducir el tiempo de desarrollo de la demostración.",
-                "Se utilizó Google Sheets como almacenamiento temporal para visualizar los datos de los prospectos sin incorporar una base de datos propia.",
-                "Se estructuraron los datos en tiempo real para facilitar la revisión y adaptación del flujo conversacional.",
-            ],
-            stack: ["React", "JavaScript", "Google Apps Script", "Google Sheets API"],
-            images: [chatbot1, chatbot2], 
-            repoLink: "https://github.com/MayraMoy/ChatBot.git",
-            demoLink: "https://demo-chat-red.vercel.app/"
         },
     ];

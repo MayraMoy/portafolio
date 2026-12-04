@@ -1,9 +1,8 @@
 const ProjectsHeader = () => (
-  <div className="flex flex-col items-start mb-12">
-    <h2 className="text-[1.85rem] md:text-[2.25rem] font-bold text-white m-0 leading-tight">
-      Mis Proyectos
+  <div className="mb-10">
+    <h2 className="font-lora font-normal uppercase text-[clamp(2.8rem,6vw,5rem)] text-white leading-[0.98] tracking-[0.03em] text-left m-0">
+      MIS PROYECTOS
     </h2>
-    <div className="w-12 h-1 mt-2 rounded-full bg-gradient-to-r from-blue-500 to-blue-400 shadow-[0_0_10px_rgba(59,130,246,0.5)]" />
   </div>
 );
 

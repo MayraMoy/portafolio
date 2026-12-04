@@ -1,12 +1,13 @@
 export const educationTimeline = [
   {
     id: "tecnicatura",
-    title: "Tecnicatura en Desarrollo de Software",
+    title: "Técnica Superior en Desarrollo de Software",
     institution: 'UPC Instituto Superior "Dr. Bernardo Houssay"',
-    date: "2024 – Actualidad",
+    date: "2024 – 2026",
   },
   {
-    id: "formacion-complementaria",
-    title: "Formación Complementaria & Especializaciones",
+    id: "programadora",
+    title: "Programadora Profesional",
+    institution: "Ministerio de Educación",
   },
 ];

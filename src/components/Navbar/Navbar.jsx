@@ -10,7 +10,7 @@ const Navbar = () => {
   const { isMenuOpen, toggleMenu, closeMenu } = useMenuToggle();
 
   return (
-    <nav className="fixed top-5 left-1/2 -translate-x-1/2 w-[90%] max-w-[1200px] h-16 px-8 flex items-center justify-between bg-[rgba(18,20,29,0.8)] backdrop-blur-2xl border border-white/10 rounded-full z-[1000] box-border max-[850px]:w-[92%] max-[850px]:px-5 max-[850px]:h-[58px]">
+    <nav className="fixed top-5 left-1/2 -translate-x-1/2 w-[90%] max-w-[1280px] h-16 px-8 flex items-center justify-between bg-[rgba(12,12,12,0.72)] backdrop-blur-xl border border-white/[0.12] shadow-[0_10px_40px_rgba(0,0,0,0.45)] rounded-full z-[1000] box-border max-[850px]:w-[92%] max-[850px]:px-5 max-[850px]:h-[58px]">
       <Brand />
 
       <NavLinks isMenuOpen={isMenuOpen} onLinkClick={closeMenu} />

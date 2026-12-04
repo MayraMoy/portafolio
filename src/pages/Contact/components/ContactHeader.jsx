@@ -1,17 +1,12 @@
-import React from 'react';
-
-const ContactHeader = ({ title, subtitle }) => {
-  return (
-    <div className="text-center mb-12 md:mb-18">
-      <h2 className="text-3xl md:text-4xl font-bold text-white m-0">
-        {title}
-      </h2>
-      <div className="w-[50px] h-[3px] bg-blue-400 mx-auto mt-3 rounded-full shadow-[0_0_12px_rgba(96,165,250,0.6)]" />
-      <p className="mt-6 text-base text-slate-400 max-w-[600px] mx-auto leading-relaxed">
-        {subtitle}
-      </p>
-    </div>
-  );
-};
+const ContactHeader = ({ title, subtitle }) => (
+  <div className="mb-12 text-left">
+    <h2 className="font-lora font-normal uppercase text-[clamp(2.8rem,6vw,5rem)] text-white leading-[0.98] tracking-[0.03em] m-0">
+      {title}
+    </h2>
+    <p className="mt-6 font-lato text-[clamp(0.95rem,1.4vw,1.1rem)] font-normal tracking-[0.02em] leading-[1.75] text-white/75 max-w-[58ch]">
+      {subtitle}
+    </p>
+  </div>
+);
 
 export default ContactHeader;
