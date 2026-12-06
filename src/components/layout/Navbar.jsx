@@ -11,17 +11,14 @@ export default function Navbar() {
       <div className="mx-auto flex max-w-6xl items-center justify-between px-6 py-3.5">
         <a
           href="#inicio"
-          className="inline-flex items-center gap-2.5 font-display text-lg font-semibold tracking-tight text-sapphire-night transition hover:text-sapphire"
+          aria-label={`Inicio - ${PROFILE_INFO.name}`}
+          className="inline-flex items-center transition opacity-90 hover:opacity-100"
         >
           <img
             src={logo}
             alt={`Logo de ${PROFILE_INFO.name}`}
             className="h-9 w-auto object-contain"
           />
-          <span>
-            {PROFILE_INFO.name}
-            <span className="text-sapphire">.</span>
-          </span>
         </a>
 
         <nav className="hidden items-center gap-8 md:flex">

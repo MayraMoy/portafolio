@@ -76,11 +76,11 @@ export default function ContactSection() {
           </p>
         </Reveal>
 
-        <div className="mt-12 grid items-stretch gap-8 lg:grid-cols-12">
-          <Reveal className="h-full lg:col-span-7">
+        <div className="mt-10 grid items-stretch gap-6 sm:mt-12 sm:gap-8 lg:grid-cols-12">
+          <Reveal className="h-full min-w-0 lg:col-span-7">
             <form
               onSubmit={handleWhatsAppSubmit}
-              className="flex h-full flex-col justify-between rounded-2xl border border-sapphire-soft/60 bg-white p-6 shadow-sm shadow-sapphire-muted/10 sm:p-8"
+              className="flex h-full flex-col justify-between rounded-2xl border border-sapphire-soft/60 bg-white p-5 shadow-sm shadow-sapphire-muted/10 sm:p-8"
             >
               <div>
               <div className="grid gap-5 sm:grid-cols-2">
@@ -147,30 +147,30 @@ export default function ContactSection() {
               </div>
               </div>
 
-              <div className="mt-6 flex flex-wrap items-center gap-3.5">
+              <div className="mt-6 flex flex-wrap items-center gap-3">
                 <button
                   type="submit"
-                  className="inline-flex items-center gap-2.5 rounded-full bg-sapphire px-6 py-3.5 text-sm font-semibold text-white shadow-sm shadow-sapphire/25 transition hover:bg-sapphire-deep"
+                  className="inline-flex items-center gap-2 rounded-full bg-sapphire px-5 py-3 text-sm font-semibold text-white shadow-sm shadow-sapphire/25 transition hover:bg-sapphire-deep sm:px-6 sm:py-3.5"
                 >
-                  <FaWhatsapp className="h-4 w-4" />
+                  <FaWhatsapp className="h-4 w-4 shrink-0" />
                   Enviar por WhatsApp
-                  <FiArrowUpRight className="h-4 w-4" />
+                  <FiArrowUpRight className="h-4 w-4 shrink-0" />
                 </button>
 
                 <button
                   type="button"
                   onClick={handleEmailSubmit}
-                  className="inline-flex items-center gap-2 rounded-full border border-sapphire-soft bg-white px-6 py-3.5 text-sm font-semibold text-sapphire-night transition hover:border-sapphire-muted hover:bg-sapphire-soft/15"
+                  className="inline-flex items-center gap-2 rounded-full border border-sapphire-soft bg-white px-5 py-3 text-sm font-semibold text-sapphire-night transition hover:border-sapphire-muted hover:bg-sapphire-soft/15 sm:px-6 sm:py-3.5"
                 >
-                  <FiMail className="h-4 w-4 text-sapphire" />
+                  <FiMail className="h-4 w-4 shrink-0 text-sapphire" />
                   Enviar por email
                 </button>
               </div>
             </form>
           </Reveal>
 
-          <Reveal delay={140} className="h-full lg:col-span-5">
-            <div className="flex h-full flex-col justify-center rounded-2xl border border-sapphire-soft/60 bg-white p-6 shadow-sm shadow-sapphire-muted/10 sm:p-8">
+          <Reveal delay={140} className="h-full min-w-0 lg:col-span-5">
+            <div className="flex h-full flex-col justify-center rounded-2xl border border-sapphire-soft/60 bg-white p-5 shadow-sm shadow-sapphire-muted/10 sm:p-8">
               <div>
                 <h3 className="font-display text-lg font-semibold text-sapphire-night">
                   Canales directos
@@ -213,13 +213,13 @@ export default function ContactSection() {
                     href={PROFILE_INFO.whatsappUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="flex items-center justify-between rounded-xl border border-sapphire-soft/50 bg-sapphire-bg px-3.5 py-3 text-sm font-medium text-sapphire-night transition hover:border-sapphire-muted hover:bg-sapphire-soft/20 hover:text-sapphire-deep"
+                    className="flex items-center justify-between gap-2 rounded-xl border border-sapphire-soft/50 bg-sapphire-bg px-3.5 py-3 text-sm font-medium text-sapphire-night transition hover:border-sapphire-muted hover:bg-sapphire-soft/20 hover:text-sapphire-deep"
                   >
-                    <span className="flex items-center gap-2.5">
+                    <span className="flex min-w-0 items-center gap-2.5 truncate">
                       <FiPhone className="h-4 w-4 shrink-0 text-sapphire" />
-                      {PROFILE_INFO.phoneDisplay}
+                      <span className="truncate">{PROFILE_INFO.phoneDisplay}</span>
                     </span>
-                    <span className="text-xs font-semibold text-sapphire">
+                    <span className="shrink-0 text-xs font-semibold text-sapphire">
                       WhatsApp →
                     </span>
                   </a>

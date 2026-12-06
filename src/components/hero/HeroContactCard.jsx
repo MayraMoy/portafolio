@@ -14,9 +14,9 @@ export default function HeroContactCard() {
   };
 
   return (
-    <div>
+    <div className="min-w-0">
       <div className="overflow-hidden rounded-2xl border border-sapphire-soft/60 bg-white shadow-lg shadow-sapphire-muted/10">
-        <div className="relative h-48 w-full overflow-hidden sm:h-52">
+        <div className="relative h-44 w-full overflow-hidden sm:h-52">
           <img
             src={programadorImg}
             alt="Espacio de trabajo y desarrollo web"
@@ -29,7 +29,7 @@ export default function HeroContactCard() {
           </span>
         </div>
 
-        <div className="p-6 sm:p-7">
+        <div className="p-5 sm:p-7">
           <h2 className="font-display text-lg font-semibold text-sapphire-night">
             Cómo encontrarme
           </h2>
@@ -72,13 +72,13 @@ export default function HeroContactCard() {
               href={PROFILE_INFO.whatsappUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="flex items-center justify-between rounded-xl border border-sapphire-soft/50 bg-sapphire-bg px-3.5 py-2.5 text-sm font-medium text-sapphire-night transition hover:border-sapphire-muted hover:bg-sapphire-soft/20 hover:text-sapphire-deep"
+              className="flex items-center justify-between gap-2 rounded-xl border border-sapphire-soft/50 bg-sapphire-bg px-3.5 py-2.5 text-sm font-medium text-sapphire-night transition hover:border-sapphire-muted hover:bg-sapphire-soft/20 hover:text-sapphire-deep"
             >
-              <span className="flex items-center gap-2.5">
+              <span className="flex min-w-0 items-center gap-2.5 truncate">
                 <FiPhone className="h-4 w-4 shrink-0 text-sapphire" />
-                {PROFILE_INFO.phoneDisplay}
+                <span className="truncate">{PROFILE_INFO.phoneDisplay}</span>
               </span>
-              <span className="text-xs font-semibold text-sapphire">
+              <span className="shrink-0 text-xs font-semibold text-sapphire">
                 WhatsApp →
               </span>
             </a>

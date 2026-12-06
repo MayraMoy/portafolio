@@ -13,12 +13,12 @@ export default function Hero() {
         className="pointer-events-none absolute -top-36 right-0 h-[420px] w-[520px] rounded-full bg-sapphire-soft/35 blur-[110px]"
       />
 
-      <div className="relative mx-auto max-w-6xl px-6 py-20 md:py-28">
-        <div className="grid items-center gap-12 lg:grid-cols-12 lg:gap-10">
-          <Reveal className="lg:col-span-7">
+      <div className="relative mx-auto max-w-6xl px-6 py-12 sm:py-16 md:py-24">
+        <div className="grid items-center gap-10 lg:grid-cols-12 lg:gap-10">
+          <Reveal className="min-w-0 lg:col-span-7">
             <HeroIntro />
           </Reveal>
-          <Reveal delay={140} className="lg:col-span-5">
+          <Reveal delay={140} className="min-w-0 lg:col-span-5">
             <HeroContactCard />
           </Reveal>
         </div>
