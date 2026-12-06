@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+@theme {
+  --font-poppins: "Poppins", sans-serif;
+  --font-lato: "Lato", sans-serif;
+  --font-lora: "Lora", serif;
+
+  /* Sapphire nightfall whisper */
+  --color-sapphire: #0474C4;
+  --color-sapphire-deep: #06457F;
+  --color-sapphire-muted: #5379AE;
+  --color-sapphire-soft: #A8C4EC;
+  --color-sapphire-slate: #2C444C;
+  --color-sapphire-night: #262B40;
+  --color-sapphire-bg: #F6F9FD;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-sapphire-bg);
+  color: var(--color-sapphire-night);
+  font-family: var(--font-lato);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4, .font-display {
+  font-family: var(--font-poppins);
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
