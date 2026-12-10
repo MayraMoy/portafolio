@@ -1,4 +1,4 @@
-import { FiArrowUpRight } from "react-icons/fi";
+import { FiArrowRight } from "react-icons/fi";
 import { SERVICES_LIST, SERVICES_SECTION } from "../../data/services";
 import Reveal from "../ui/Reveal";
 import ResponsiveCardGrid from "../ui/ResponsiveCardGrid";
@@ -8,7 +8,7 @@ export default function Services() {
   return (
     <section
       id="servicios"
-      className="border-b border-sapphire-soft/40 bg-[#F5F8FD] py-20 md:py-24"
+      className="bg-[#F5F8FD] py-20 md:py-24"
     >
       <div className="mx-auto max-w-6xl px-6">
         <Reveal className="max-w-2xl">
@@ -37,10 +37,10 @@ export default function Services() {
               href={SERVICES_SECTION.ctaWhatsappUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex shrink-0 items-center gap-2 rounded-full bg-sapphire px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-sapphire-deep"
+              className="inline-flex shrink-0 items-center gap-2.5 rounded-lg bg-sapphire px-5 py-3 text-sm font-semibold text-white shadow-sm shadow-sapphire/20 transition hover:bg-sapphire-deep"
             >
               {SERVICES_SECTION.ctaLabel}
-              <FiArrowUpRight className="h-4 w-4" />
+              <FiArrowRight className="h-4 w-4" />
             </a>
           </div>
         </Reveal>

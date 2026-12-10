@@ -1,3 +1,6 @@
+import systemsMockup from "../assets/mockups (2).webp";
+import websitesMockup from "../assets/mockups.webp";
+
 export const SERVICES_SECTION = {
   title: "Servicios pensados para tu negocio",
   subtitle:
@@ -12,13 +15,14 @@ export const SERVICES_LIST = [
   {
     id: "custom-systems",
     title: "Sistemas y aplicaciones web a medida",
+    imageSrc: systemsMockup,
+    imageAlt: "Sistema web institucional visualizado en un teléfono móvil",
     description:
       "Ideal para clínicas, instituciones y empresas que necesitan ordenar su operación diaria y dejar atrás planillas o procesos manuales.",
     highlights: [
       "Gestión de turnos, clientes, agendas o contenido en un solo lugar.",
-      "Accesos seguros con distintos permisos según cada usuario o área.",
-      "Diseño simple para que tu equipo trabaje cómodo desde cualquier dispositivo.",
-      "Acompañamiento completo desde la idea inicial hasta la puesta en marcha.",
+      "Accesos seguros con permisos diferenciados para cada área.",
+      "Diseño simple para trabajar cómodo desde cualquier dispositivo.",
     ],
     ctaLabel: "Consultar por un sistema",
     whatsappUrl:
@@ -27,13 +31,14 @@ export const SERVICES_LIST = [
   {
     id: "websites-landing",
     title: "Sitios web profesionales y landing pages",
+    imageSrc: websitesMockup,
+    imageAlt: "Sitio web comercial visualizado en un teléfono móvil",
     description:
       "Pensado para emprendedores, negocios locales y profesionales independientes que buscan generar confianza y recibir más consultas.",
     highlights: [
       "Diseño claro y adaptable a celulares, tablets y computadoras.",
-      "Estructura pensada para explicar lo que ofrecés y facilitar el contacto.",
-      "Carga rápida y base preparada para posicionarse en buscadores.",
-      "Conexión directa con WhatsApp, correo electrónico y redes sociales.",
+      "Estructura enfocada en mostrar tu propuesta y facilitar el contacto.",
+      "Carga rápida con conexión directa a WhatsApp, email y redes.",
     ],
     ctaLabel: "Consultar por mi sitio web",
     whatsappUrl:
