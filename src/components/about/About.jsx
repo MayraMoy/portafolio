@@ -1,78 +1,70 @@
-import { FiAward, FiDownload } from "react-icons/fi";
-import { ABOUT_CREDENTIALS, ABOUT_SECTION } from "../../data/about";
+import { FiMapPin } from "react-icons/fi";
+import { ABOUT_SECTION } from "../../data/about";
 import { PROFILE_INFO } from "../../data/profile";
-import mayraPhoto from "../../assets/mayra.jpeg";
+import mayraPhoto from "../../assets/mayra.jpg";
+import programadorImg from "../../assets/programador.webp";
 import Reveal from "../ui/Reveal";
 
 export default function About() {
   return (
-    <section
-      id="sobre-mi"
-      className="border-b border-sapphire-soft/40 bg-white py-20 md:py-24"
-    >
+    <section id="sobre-mi" className="bg-[#F5F8FD] py-20 md:py-24">
       <div className="mx-auto max-w-6xl px-6">
-        <div className="grid gap-10 lg:grid-cols-12 lg:items-center">
-          <Reveal className="lg:col-span-5">
-            <div className="overflow-hidden rounded-2xl border border-sapphire-soft/60 bg-sapphire-bg shadow-sm shadow-sapphire-muted/10">
-              <div className="h-60 w-full overflow-hidden sm:h-64">
-                <img
-                  src={mayraPhoto}
-                  alt={PROFILE_INFO.name}
-                  className="h-full w-full object-cover object-top"
-                />
-              </div>
-
-              <div className="p-6 sm:p-7">
-                <div className="flex items-center gap-2.5 border-b border-sapphire-soft/40 pb-4">
-                  <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-sapphire-soft/35 text-sapphire-deep">
-                    <FiAward className="h-4 w-4" />
-                  </div>
-                  <h3 className="font-display text-lg font-semibold text-sapphire-night">
-                    Formación y respaldo
-                  </h3>
+        <Reveal>
+          <div className="overflow-hidden rounded-2xl border border-sapphire-soft/45 bg-white shadow-[0_18px_45px_rgba(38,43,64,0.08)]">
+            <div className="grid lg:grid-cols-12">
+              {/* Left Profile Column */}
+              <div className="border-b border-sapphire-soft/35 bg-[#F9FBFE] lg:col-span-4 lg:border-r lg:border-b-0">
+                <div className="relative h-28 overflow-hidden bg-sapphire-night sm:h-32">
+                  <img
+                    src={programadorImg}
+                    alt=""
+                    aria-hidden="true"
+                    className="h-full w-full object-cover object-center"
+                  />
+                  <div
+                    aria-hidden="true"
+                    className="absolute inset-0 bg-gradient-to-r from-[#262B40]/85 via-[#262B40]/65 to-[#06457F]/55"
+                  />
                 </div>
 
-                <div className="mt-5 space-y-5">
-                  {ABOUT_CREDENTIALS.map((item) => (
-                    <div key={item.title}>
-                      <h4 className="font-display text-sm font-semibold text-sapphire-night">
-                        {item.title}
-                      </h4>
-                      <p className="mt-1 text-sm leading-relaxed text-sapphire-slate">
-                        {item.detail}
-                      </p>
-                    </div>
+                <div className="px-6 pb-6 sm:px-7 sm:pb-8">
+                  <div className="relative -mt-12 mb-4 h-24 w-24 overflow-hidden rounded-full border-4 border-white bg-white shadow-md">
+                    <img
+                      src={mayraPhoto}
+                      alt={PROFILE_INFO.name}
+                      className="h-full w-full object-cover object-top"
+                    />
+                  </div>
+
+                  <h3 className="font-poppins text-xl font-bold text-sapphire-night">
+                    Mayra Yazmin Moyano
+                  </h3>
+                  <p className="mt-1 text-sm font-medium leading-snug text-sapphire-deep">
+                    Desarrolladora Full Stack | Desarrollo Web y Aplicaciones a
+                    Medida
+                  </p>
+                  <p className="mt-2.5 inline-flex items-center gap-1.5 text-xs text-sapphire-muted">
+                    <FiMapPin className="h-3.5 w-3.5 shrink-0 text-sapphire" />
+                    <span>{PROFILE_INFO.location}</span>
+                  </p>
+                </div>
+              </div>
+
+              {/* Right Bio Column */}
+              <div className="p-6 sm:p-8 lg:col-span-8 lg:p-10">
+                <h2 className="font-poppins text-2xl font-bold leading-snug tracking-tight text-sapphire-night sm:text-3xl">
+                  {ABOUT_SECTION.intro}
+                </h2>
+
+                <div className="mt-5 space-y-4 text-base leading-relaxed text-sapphire-slate">
+                  {ABOUT_SECTION.story.map((paragraph) => (
+                    <p key={paragraph}>{paragraph}</p>
                   ))}
                 </div>
               </div>
             </div>
-          </Reveal>
-
-          <Reveal delay={140} className="lg:col-span-7">
-            <h2 className="font-display text-3xl font-bold tracking-tight text-sapphire-night sm:text-4xl">
-              {ABOUT_SECTION.title}
-            </h2>
-            <p className="mt-4 text-lg font-medium leading-relaxed text-sapphire-deep">
-              {ABOUT_SECTION.intro}
-            </p>
-            <div className="mt-5 space-y-4 text-base leading-relaxed text-sapphire-slate">
-              {ABOUT_SECTION.story.map((paragraph) => (
-                <p key={paragraph}>{paragraph}</p>
-              ))}
-            </div>
-
-            <div className="mt-7">
-              <a
-                href={PROFILE_INFO.cvUrl}
-                download={PROFILE_INFO.cvFileName}
-                className="inline-flex items-center gap-2 rounded-full border border-sapphire-soft bg-sapphire-bg px-5 py-2.5 text-sm font-semibold text-sapphire-deep transition hover:border-sapphire hover:bg-sapphire-soft/25"
-              >
-                <FiDownload className="h-4 w-4 text-sapphire" />
-                Descargar CV completo
-              </a>
-            </div>
-          </Reveal>
-        </div>
+          </div>
+        </Reveal>
       </div>
     </section>
   );
