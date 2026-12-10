@@ -19,3 +19,36 @@ export const PROFILE_INFO = {
   summary:
     "Diseño y desarrollo sitios y sistemas web claros, seguros y fáciles de usar para que tu negocio o proyecto funcione mejor en internet.",
 };
+
+export const HERO_BANNER = {
+  titleLine1: "Mayra Moyano",
+  titleLine2: "Desarrolladora Web Freelance",
+  bullets: [
+    "Sistemas y aplicaciones web a medida",
+    "Sitios web profesionales y landing pages",
+    "Diseño claro, seguro y adaptable a cualquier pantalla",
+  ],
+  ctaLabel: "Ver servicios",
+  ctaHref: "#servicios",
+};
+
+export const HERO_VALUE_PROPS = [
+  {
+    id: "fullstack",
+    title: "Soluciones de punta a punta",
+    description:
+      "Desde la idea y el diseño hasta la puesta en marcha de tu sistema o sitio web.",
+  },
+  {
+    id: "direct",
+    title: "Atención directa por tu proyecto",
+    description:
+      "Comunicación clara, sin intermediarios y pensada para resolver lo que tu negocio necesita.",
+  },
+];
+
+export const HERO_FEATURE_CARD = {
+  title: "Desarrolladora web en Córdoba",
+  description:
+    "Desarrollo sistemas de gestión, portales institucionales y sitios web a medida para emprendedores, pymes, clínicas e instituciones.",
+};

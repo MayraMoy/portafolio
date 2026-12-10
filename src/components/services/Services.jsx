@@ -8,7 +8,7 @@ export default function Services() {
   return (
     <section
       id="servicios"
-      className="border-b border-sapphire-soft/40 bg-white py-20 md:py-24"
+      className="border-b border-sapphire-soft/40 bg-[#F5F8FD] py-20 md:py-24"
     >
       <div className="mx-auto max-w-6xl px-6">
         <Reveal className="max-w-2xl">
@@ -29,7 +29,7 @@ export default function Services() {
         </ResponsiveCardGrid>
 
         <Reveal delay={180}>
-          <div className="mt-10 flex flex-col items-start justify-between gap-4 rounded-2xl border border-sapphire-soft/50 bg-sapphire-bg px-6 py-5 sm:flex-row sm:items-center">
+          <div className="mt-10 flex flex-col items-start justify-between gap-4 rounded-2xl border border-sapphire-soft/50 bg-white px-6 py-5 shadow-xs sm:flex-row sm:items-center">
             <p className="text-sm font-medium text-sapphire-slate sm:text-base">
               {SERVICES_SECTION.ctaPrompt}
             </p>
